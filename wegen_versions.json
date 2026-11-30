@@ -2,43 +2,43 @@
  "위젠올시리즈": {
   "버전": "2.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allseries5-setup-2.0.exe",
-  "sha256": "40c84443287e6c7b766a929eb024115fc753b1392a877ac514da441a8acb46e1",
+  "sha256": "b15f148ad8052e32fabf5e0d53c532d5d370d9469bd1c2dcbd0fd317a57d0796",
   "안내": ""
  },
  "위젠올인원": {
   "버전": "2.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allinone-setup-2.0.exe",
-  "sha256": "38144152c95f30a7c298703a26e3f6497dba0cd18c87f74ae1c853195b6896ab",
+  "sha256": "400a7df10ac89f0893dbff545d282aad2363ec1470efb904df1b257deee69a5d",
   "안내": ""
  },
  "위젠올두": {
   "버전": "2.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-alldo-setup-2.0.exe",
-  "sha256": "866a94a12c52c96d59017c10cbf3df8d763690b92c2c215c16573a917693b91d",
+  "sha256": "b5570e2e790f0c6f5ffb1cf17eea14c7b4cdec203c9db7cc60d19392ab590b33",
   "안내": ""
  },
  "위젠올맵": {
   "버전": "2.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allmap-setup-2.0.exe",
-  "sha256": "7d046aa31ca9b1638bd8ffe39f573bf8cd214cdb7b6eaefe2fd5bf2b46dba072",
+  "sha256": "652305694ee9a701384e0bf368364a830fba676ef044f63a49d7481629486cad",
   "안내": ""
  },
  "위젠올쳌": {
   "버전": "2.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allcheck-setup-2.0.exe",
-  "sha256": "18e8568c86bfad47ad960d405658520e92d44c1151817671c592009f56dd553f",
+  "sha256": "870d1938c992440f333974762276d3bd3494223b58ac35df61b79de55aa5487a",
   "안내": ""
  },
  "위젠올라이트": {
   "버전": "2.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allwrite-setup-2.0.exe",
-  "sha256": "1b70c4f61b3fff35e302df37cd0b0d984dfa24a5d781383937ca0e5e3c5c1142",
+  "sha256": "44667b5246e4332efbe6b134aad401650e725d84110b0ad509dc93c336b27807",
   "안내": ""
  },
  "위젠워크북": {
   "버전": "3.0",
   "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-workbook-setup-3.0.exe",
-  "sha256": "50b6394770d49f1549751c9d6363a177ddd50985b19a7d9c5ed2b5f98ac5dd61",
+  "sha256": "dcf8f1c0da9588752586e11377876c0dc0f3db1fdab9bb73f3080a624a2a6cb4",
   "안내": ""
  }
 }
