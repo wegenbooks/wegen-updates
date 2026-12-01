@@ -1,14 +1,14 @@
 {
  "위젠올시리즈": {
-  "버전": "2.0",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allseries5-setup-2.0.exe",
-  "sha256": "b15f148ad8052e32fabf5e0d53c532d5d370d9469bd1c2dcbd0fd317a57d0796",
+  "버전": "2.0.1",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261201/wegen-allseries5-setup-2.0.1.exe",
+  "sha256": "530a5bd7e439b16b81080d55729e71b0fd1167e7bc891955e6d3c6b151c8f273",
   "안내": ""
  },
  "위젠올인원": {
-  "버전": "2.0",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allinone-setup-2.0.exe",
-  "sha256": "400a7df10ac89f0893dbff545d282aad2363ec1470efb904df1b257deee69a5d",
+  "버전": "2.0.1",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261201/wegen-allinone-setup-2.0.1.exe",
+  "sha256": "7d1efc6626cfd873d05decce68bfe164e9c35901856c82d0e2e96f4ebd7c992a",
   "안내": ""
  },
  "위젠올두": {
