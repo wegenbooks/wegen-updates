@@ -1,38 +1,38 @@
 {
  "위젠올시리즈": {
-  "버전": "2.0.1",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261201/wegen-allseries5-setup-2.0.1.exe",
-  "sha256": "530a5bd7e439b16b81080d55729e71b0fd1167e7bc891955e6d3c6b151c8f273",
+  "버전": "2.0.2",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261202/wegen-allseries5-setup-2.0.2.exe",
+  "sha256": "33e4ae718b126147ee1f27d0aea1ebd5748ddacf88c350ef69e7637abd9b7933",
   "안내": ""
  },
  "위젠올인원": {
-  "버전": "2.0.1",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261201/wegen-allinone-setup-2.0.1.exe",
-  "sha256": "7d1efc6626cfd873d05decce68bfe164e9c35901856c82d0e2e96f4ebd7c992a",
+  "버전": "2.0.2",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261202/wegen-allinone-setup-2.0.2.exe",
+  "sha256": "325620367a6964ef2585f060fa449f06978d5f2893a21c1f3860088592417b91",
   "안내": ""
  },
  "위젠올두": {
-  "버전": "2.0",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-alldo-setup-2.0.exe",
-  "sha256": "b5570e2e790f0c6f5ffb1cf17eea14c7b4cdec203c9db7cc60d19392ab590b33",
+  "버전": "2.0.1",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261202/wegen-alldo-setup-2.0.1.exe",
+  "sha256": "a3ad5a8b5b5a1874a8352396f500ba0c6b29f33e1f70e8d6e41152a7ec44fcd1",
   "안내": ""
  },
  "위젠올맵": {
-  "버전": "2.0",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allmap-setup-2.0.exe",
-  "sha256": "652305694ee9a701384e0bf368364a830fba676ef044f63a49d7481629486cad",
+  "버전": "2.0.1",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261202/wegen-allmap-setup-2.0.1.exe",
+  "sha256": "dc738540ca6ba40e98288e55116ddf93e01ca9a8faa2f2fbaef8f35e78d061be",
   "안내": ""
  },
  "위젠올쳌": {
-  "버전": "2.0",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allcheck-setup-2.0.exe",
-  "sha256": "870d1938c992440f333974762276d3bd3494223b58ac35df61b79de55aa5487a",
+  "버전": "2.0.1",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261202/wegen-allcheck-setup-2.0.1.exe",
+  "sha256": "3d3eb36222c291d6bc50d8c2345617be62088878084a3948046ac5ce2df81ea3",
   "안내": ""
  },
  "위젠올라이트": {
-  "버전": "2.0",
-  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261130/wegen-allwrite-setup-2.0.exe",
-  "sha256": "44667b5246e4332efbe6b134aad401650e725d84110b0ad509dc93c336b27807",
+  "버전": "2.0.1",
+  "주소": "https://github.com/wegenbooks/wegen-updates/releases/download/20261202/wegen-allwrite-setup-2.0.1.exe",
+  "sha256": "a8f1ae08f1dacfa37e910ba7a6aea9a179da7b5e952c6b256166d9f2a26f744c",
   "안내": ""
  },
  "위젠워크북": {
